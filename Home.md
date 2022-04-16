@@ -1,26 +1,23 @@
-# Notepad Plus
 
-##### 以文本编辑为主要操作方式的便携工具包。致力于解放双手，使用键盘高效工作
-
-#### 程序包列表
+### 程序包列表
 
 - Basic Package 提供基础功能
 
 - Chemical Mapping 帮助理解物质间转化反应关系
 - Learn Words Better 将英文短语嵌入合适的语境并输出打印文档
 
-## Basic Package
+# Basic Package
 
 - 使用<kbd>Ctrl</kbd>+<kbd>滚轮</kbd>缩放字体
 - 使用`:font 字体文件名 标题字体文件名`命令设置打印字体,默认使用系统目录下字体
 - 每**10分钟**自动保存为文本文档（.\日期.txt）
 - 正常退出自动保存文档
 
-## Chemical Mapping
+# Chemical Mapping
 
 可以将化学方程式配平并转化为结构思维导图的程序
 
-#### 生成xmind思维导图
+### 生成xmind思维导图
 
 - 请在每一行内填充一个化学方程式
 
@@ -41,7 +38,7 @@
 - 使用 Xmind 8 打开生成的文件（警告：使用 Xmind 2020+ 将无法打开生成的文档）[官网](https://www.xmind.cn/xmind8-pro/)
 - 作为中间文件，将生成save.json
 
-## Learn Words Better
+# Learn Words Better
 
 - 输入一个单词或一个短语，按<kbd>Shift</kbd>+<kbd>Enter</kbd>打开搜索框（从百度翻译获取句源，包含牛津，柯林斯，英英，双语等句源）
 
